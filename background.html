@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="background" id="background">
+        <div class="boxes1" id="boxes1">
+            <div class="box1">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="box2">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="box3">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+        <div class="boxes2" id="boxes2">
+            <div class="box1">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="box2">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+        <div class="boxes3" id="boxes3">
+            <div class="box1">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+        <!-- <div class="boxes" id="boxes">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div> -->
+    </div>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            background-color: black;
+            width: 100%;
+            height: 100%;
+
+            overflow: hidden;
+        }
+
+        .background {
+            background-color: black;
+            width: 100%;
+            height: 100%;
+
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            /* gap: 30px; 삭제 예정 */
+
+            filter: blur(2px);
+        }
+
+        .boxes1, .boxes2, .boxes3 {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            
+            position: absolute;
+            transform: translate(-50%, -50%);
+            gap: 210px;
+        }
+        .boxes2 {
+            left: 300px;
+        }
+        .boxes3 {
+            left: 500px
+        }
+
+        .box1 div, .box2 div, .box3 div {
+            background-color: yellowgreen;
+            width: 21px;
+            height: 21px;
+            margin-bottom: 3px;
+        }
+
+        .boxes1 .box1 {
+            position: relative;
+            top: 24px;
+        }
+        .boxes1 .box2 {
+            position: relative;
+            top: -24px;
+        }
+        .boxes2 .box1 {
+            position: relative;
+            top: -48px
+        }
+
+        /* .boxes {
+            height: 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            position: absolute;
+            top: 0px;
+        }
+        .boxes div {
+            background-color: aqua;
+            width: 20px;
+            height: 20px;
+        } */
+    </style>
+
+    <script>
+        const boxes1 = document.getElementById("boxes1")
+        const boxes2 = document.getElementById("boxes2")
+        const boxes3 = document.getElementById("boxes3")
+        let number = document.getElementBy
+
+        const test = document.getElementsByTagName("box1")
+        console.log(test)
+
+        const maxNum = 1000
+        let moveNum1 = 1001
+        let moveNum2 = 1001
+        let moveNum3 = 1001
+
+        const boxMove1 = setInterval(() => {
+            if (moveNum1 > maxNum) {
+                moveNum1 = -500
+                boxes1.style.left = `${Math.random() * document.getElementById("background").clientWidth}px`
+            }
+            moveNum1 += 24
+            boxes1.style.top = `${moveNum1}px`
+        }, 200)
+        const boxMove2 = setInterval(() => {
+            if (moveNum2 > maxNum) {
+                moveNum2 = -200
+                boxes2.style.left = `${Math.random() * document.getElementById("background").clientWidth}px`
+            }
+            moveNum2 += 24
+            boxes2.style.top = `${moveNum2}px`
+        }, 200)
+        const boxMove3 = setInterval(() => {
+            if (moveNum3 > maxNum) {
+                moveNum3 = -1000
+                boxes3.style.left = `${Math.random() * document.getElementById("background").clientWidth}px`
+            }
+            moveNum3 += 24
+            boxes3.style.top = `${moveNum3}px`
+        }, 200)
+
+        // const boxes = document.getElementById("boxes")
+        
+        // const maxNum = 1000
+        // let moveNum = 0
+
+        // const boxMove = setInterval(() => {
+        //     if (moveNum > 1000) {
+        //         moveNum = -60
+        //         boxes.style.left = `${Math.random() * document.getElementById("background").clientWidth}px`
+        //     }
+        //     moveNum += 22
+        //     boxes.style.top = `${moveNum}px`
+        //     console.log(boxes.style.top)
+        // }, 200)
+    </script>
+</body>
+
+</html>

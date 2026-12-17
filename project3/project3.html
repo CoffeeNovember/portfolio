@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>Final</title>
+    <link rel="stylesheet" href="./Home.css">
+    <script src="./Home.js" defer></script>
+</head>
+
+<body>
+    <div class="background">
+        <div class="title">회원가입 창</div>
+        <div class="Box" id="emailBox">
+            <input class="email" id="email" type="text" placeholder="이메일을 입력해 주세요.">
+            <div class="errorMessage"></div>
+        </div>
+        <div class="Box" id="nameBox">
+            <input class="name" id="name" type="text" placeholder="이름을 입력해 주세요.">
+            <div class="errorMessage"></div>
+        </div>
+        <div class="Box" id="pwdBox1">
+            <input class="pwd" id="pwd1" type="password" placeholder="비밀번호를 입력해 주세요.">
+            <div class="errorMessage"></div>
+        </div>
+        <div class="Box" id="pwdBox2">
+            <input class="pwd" id="pwd2" type="password" placeholder="비밀번호를 다시 입력해 주세요.">
+            <div class="errorMessage"></div>
+        </div>
+        <div class="phoneNumber">
+            <input class="num1" id="num1" type="tel" oninput="testFunc()" maxlength="3">
+            —
+            <input class="num2" id="num2" type="tel" oninput="testFunc()" maxlength="4">
+            —
+            <input class="num3" id="num3" type="tel" oninput="testFunc()" maxlength="4">
+        </div>
+        <div class="checkNumber">
+            <div class="checkNum" id="checkNum">000000</div>
+            <input class="checkNumButton" id="checkNumButton" type="button" value="인증번호 전송" onclick="createToken()" disabled>
+        </div>
+        <div class="checkNumber">
+            <div class="time" id="time">3:00</div>
+            <input class="checkNumButton2" id="checkNumButton2" type="button" value="인증 완료" disabled="true"
+                onclick="tokenConfirmed()">
+        </div>
+        <div class="Box" id="residentSelectBox">
+            <select class="residentSelect" id="residentSelect">
+                <option value="1" selected disabled>지역을 선택하세요</option>
+                <option value="2">서울</option>
+                <option value="3">인천</option>
+                <option value="4">경기</option>
+            </select>
+            <div class="errorMessage"></div>
+        </div>
+        <div class="Box" id="genderBox">
+            <div class="gender" id="gender">
+                <input class="radio" type="radio" name="gender" value="male">
+                <span class="genderText">남자</span>
+                <input class="radio" type="radio" name="gender" value="female">
+                <span class="genderText">여자</span>
+            </div>
+            <div class="errorMessage"></div>
+        </div>
+        <input class="submit" id="submit" type="button" value="가입하기" disabled onclick="submit()">
+</body>
+
+</html>

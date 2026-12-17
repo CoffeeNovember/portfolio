@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./toss.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <!-- 로고 -->
+        <div class="logo">
+            <img src="./img/logo.avif" alt="로고">
+        </div>
+
+        <!-- 전체 메뉴 목록 -->
+        <ul class="menu" id="menu">
+            <li><a href="#">광고</a></li>
+            <li><a href="#">페이</a></li>
+            <li><a href="#">쇼핑</a></li>
+            <li><a href="#">고객 사례</a></li>
+            <!-- '가입하기'부터 오른쪽 끝으로 밀어냄 -->
+            <li class="auth-menu"><a href="#">가입하기</a></li>
+            <li class="login-button"><a href="#">로그인</a></li>
+        </ul>
+
+        <!-- 햄버거 버튼 -->
+        <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+    <div class="slider">
+        <p>비즈니스의 모든 것</p>
+        <p>토스와 쉽고 확실하게</p>
+        <h3>하나의 아이디로 모든 비즈니스를 시작하세요</h3>
+        <a href="#">로그인 하기</a>
+    </div>
+    <h1 class="line1">모든 비즈니스의 성장에 필요한 도전,<br>수많은 도전을 해온 토스가 함께 할게요
+    </h1>
+    <div class="line2">
+        <p>토스의 압도적인 사용자 수와 경험,</p>
+        <ul class="line2List">
+            <li>
+                <p>토스 앱 가입자수</p>
+                <h1>2,800만 +</h1>
+            </li>
+            <div></div>
+            <li>
+                <p>월간 앱 사용자수</p>
+                <h1>2,480만 +</h1>
+            </li>
+            <div></div>
+            <li>
+                <p>누적 계좌 등록 수</p>
+                <h1>2억 개 +</h1>
+            </li>
+        </ul>
+        <img class="pillarImg" src="./img/기둥.avif" alt="">
+    </div>
+    <h1 class="line1">토스의 압도적인 사용자 수와 경험,<br>당신의 비즈니스 성장으로 이어져요</h1>
+    <div class="subtitle">
+        <p>광고</p>
+        <br>
+        <div>결제 데이터로 완성하는 정교한 타겟팅,<br>사용자에게는 맞춤 혜택이 되어 광고 효율이 높아져요.
+        </div>
+    </div>
+    <div class="boxList">
+        <div class="box1">
+            <p>정교한 타겟팅</p>
+            <div>토스 결제 데이터를 통해<br>반응률이 높은 사용자를 찾아<br>타겟할 수 있어요.
+            </div>
+            <img class="targetImg" src="./img/타겟.avif" alt="">
+        </div>
+        <div class="box2">
+            <p>구매력 있는<br>다양한 사용자</p>
+            <div>2,800만 유저를 가진 토스 앱에<br>노출되어 구매력 있는 다양한 사<br>용자를 만날 수 있어요.</div>
+            <img class="phone1" src="./img/다양한사용자.avif" alt="">
+        </div>
+        <div class="box2">
+            <p>빠른 성과 분석</p>
+            <div>1시간 마다 업데이트 되는 리포트로 빠르게<br>성과를 분석할 수 있어요.</div>
+            <img class="tosspay" src="./img/tosspay.svg" alt="">
+            <img class="redpillar" src="./img/빨간기둥.avif" alt="">
+        </div>
+        <div class="box1">
+            <img class="tossads" src="./img/토스애즈.avif" alt="">
+        </div>
+    </div>
+    <div class="subtitle">
+        <p>결제</p>
+        <br>
+        <div>결제 도입으로 새로운 고객까지 찾아보세요.<br>간단한 결제 과정과 풍부한 혜택, 결제 도입만으로 고객층을 넓힐 수 있어요.</div>
+    </div>
+    <div class="boxList">
+        <div class="box1">
+            <p>간단한 결제 과정</p>
+            <div>편의성을 위한 최소한의 결제 과정<br>으로 결제 전환율이 높아요.</div>
+            <img class="clock" src="./img/시계.webp" alt="">
+        </div>
+        <div class="box2">
+            <p>풍부한 혜택</p>
+            <div>구매자에게 실용적인 이익을 주어,<br>단골 고객으로 만들 수 있어요.</div>
+            <img class="tosspay" src="./img/tosspay.svg" alt="">
+            <div class="videoBox">
+                <video class="phone2" src="./img/영상1.mp4" autoplay loop></video>
+            </div>
+        </div>
+        <div class="box2">
+            <p>ROAS 보장형 광고</p>
+            <div>토스 앱에서 할인 쿠폰으로 온라인몰을<br>광고할 수 있어요. 토스페이는 광고비를<br>먼저 받지 않아요.</div>
+            <img class="cardPay" src="./img/cardPay.avif" alt="">
+        </div>
+        <div class="box1">
+            <img class="cardPay2" src="./img/cardPay2.avif" alt="">
+        </div>
+    </div>
+    <!-- 자바스크립트 -->
+    <script>
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const menu = document.getElementById('menu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

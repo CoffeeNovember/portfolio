@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="./porfolio.css">
+    <script src="./portfolio.js" defer></script>
+</head>
+
+<body>
+    <iframe src="./background.html" class="background"></iframe>
+    <div class="contentBackground">
+
+        <div class="header" id="header">
+            <h1>PORTFOLIO</h1>
+            <div class="menu" id="menu">
+                <a href="#hero">hero</a>
+                <a href="#about">about</a>
+                <a href="#skills">skills</a>
+                <a href="#projects">projects</a>
+                <a href="#contact">contact</a>
+            </div>
+            <button class="hamburger" id="hamburger-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="hero" id="hero">
+            <div class="heroBackground" id="heroBackground">
+                <img src="./img/unlock.png" alt="unlock" class="lock" id="lock">
+                <button class="unlock-btn" id="unlock-btn" onclick="unlockHero()"></button>
+            </div>
+            <div class="heroContent" id="heroContent">
+                <h1>최진혁</h1>
+                <span>~하고 싶은게 많은 나머지 매일같이 바쁜 청년~</span>
+            </div>
+        </div>
+
+        <div class="about" id="about">
+            <div class="aboutBox">
+                <button class="loadingButton" id="loadingButton1" onclick="aboutCardOpen(event)">자기소개?
+                    <div class="loading1" id="loading1">
+                        <div class="loading1Progress" id="loading1Progress">0%</div>
+                        <div class="loading1Background"></div>
+                        <div class="loading1Bar"></div>
+                    </div>
+                </button>
+                <div class="boxBackground" id="boxBackground">
+                    <div class="boxContent">풋내기 마라토너이자, 아마추어 작가이자, 이젠 게임 개발을 목표로 시작한 학생</div>
+                </div>
+            </div>
+            <div class="aboutBox">
+                <button class="loadingButton" id="loadingButton2" onclick="aboutCardOpen(event)">전공?
+                    <div class="loading1">
+                        <div class="loading1Progress">0%</div>
+                        <div class="loading1Background"></div>
+                        <div class="loading1Bar"></div>
+                    </div>
+                </button>
+                <div class="boxBackground">
+                    <div class="boxContent">현재 컴퓨터공학부 재학중...</div>
+                </div>
+            </div>
+            <div class="aboutBox">
+                <button class="loadingButton" id="loadingButton3" onclick="aboutCardOpen(event)">관심분야1?
+                    <div class="loading1">
+                        <div class="loading1Progress">0%</div>
+                        <div class="loading1Background"></div>
+                        <div class="loading1Bar"></div>
+                    </div>
+                </button>
+                <div class="boxBackground">
+                    <div class="boxContent">두세 달에 한 번씩 마라톤에 참가하는 것!</div>
+                </div>
+            </div>
+            <div class="aboutBox">
+                <button class="loadingButton" id="loadingButton4" onclick="aboutCardOpen(event)">관심분야2?
+                    <div class="loading1">
+                        <div class="loading1Progress">0%</div>
+                        <div class="loading1Background"></div>
+                        <div class="loading1Bar"></div>
+                    </div>
+                </button>
+                <div class="boxBackground">
+                    <div class="boxContent">웹소설과 단편 소설을 시간 날때마다 짬짬히 쓰는것!</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills" id="skills">
+            <!-- <button onclick="wordWriter()">testBtn</button> 글자 실험용 -->
+            <!-- <div class="skillBox" id="test">_</div> -->
+            <div class="skillBox" id="skillBox1" onmouseenter="revealSkillContent(event)"
+                onmouseleave="hideSkillContent(event)">SQL
+                <img class="skillImg1" src="./img/greenDB.png" alt="dbImg">
+                <span class="skillContent"></span>
+            </div>
+            <div class="skillBox" id="skillBox2" onmouseenter="revealSkillContent(event)" ,
+                onmouseleave="hideSkillContent(event)">JAVA
+                <img class="skillImg2" src="./img/greenJava.png" alt="javaImg">
+                <span class="skillContent"></span>
+            </div>
+            <div class="skillBox" id="skillBox3" onmouseenter="revealSkillContent(event)" ,
+                onmouseleave="hideSkillContent(event)">Python
+                <img class="skillImg3" src="./img/greenPython.png" alt="pythonImg">
+                <span class="skillContent"></span>
+            </div>
+        </div>
+
+        <div class="projects" id="projects">
+            <div class="projectHeader">
+                <button class="tab" id="tab1">탭1</button>
+                <button class="tab active" id="tab2">탭2</button>
+                <button class="tab" id="tab3">탭3</button>
+            </div>
+            <div class="projectBody">
+                <iframe class="projectWindow" id="projectWindow" src="./project2/project2.html"></iframe>
+            </div>
+        </div>
+
+        <div class="contact" id="contact">
+            <div class="contactImgBox">
+                <h2>wanna contact?</h2>
+                <img src="./img/greenBearDDabong.png" alt="greenBearDDabong">
+            </div>
+            <div class="contactContent">
+                <ul>
+                    <li>tel : 010.6313.4695</li>
+                    <li>mail : akffkroddl12@naver.com</li>
+                    <li>Discord : not working anymore!</li>
+                </ul>
+            </div>
+        </div>
+        <div> 오늘의 날씨... </div>
+    </div>
+</body>
+
+</html>

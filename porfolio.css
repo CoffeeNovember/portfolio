@@ -1,0 +1,576 @@
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /* 움직이는 배경 */
+
+        html,
+        body {
+            background-color: black;
+            width: 100%;
+            height: 100%;
+        }
+
+        .background {
+            width: 100%;
+            height: 100%;
+            border: none;
+
+            position: fixed;
+            z-index: 0;
+        }
+
+        .contentBackground {
+            width: 70%;
+            height: 100%;
+
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+
+        }
+
+    /* header */
+
+.header {
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    position: absolute;
+
+    padding: 0px 30px;
+}
+
+.header h1 {
+    color: greenyellow;
+    margin-right: 30px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.menu a {
+    background-color: black;
+    color: greenyellow;
+    font-weight: 700;
+    border: 1px solid greenyellow;
+    border-radius: 15px;
+    padding: 1px 7px;
+    text-decoration: none;
+}
+
+.hamburger {
+    width: 30px;
+    height: 30px;
+
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+
+    border: none;
+    background: none;
+
+    cursor: pointer;
+}
+.hamburger span {
+    background-color: greenyellow;
+    width: 100%;
+    height: 5px;
+
+    border-radius: 15px;
+}
+@media (max-width:768px) {
+    .menu {
+        display: none;
+    }    
+    .hamburger {
+        display: flex;
+        position: absolute;
+        right: 10%;
+    }
+    .menu.active {
+        width: 100%;
+        
+        display: flex;
+        flex-direction: column;
+
+        gap: 10px;
+
+        position: absolute;
+        top: 45px;
+        left: 0;
+
+        z-index: 1;
+    }
+}
+
+/* hero 파트 */
+
+.hero {
+    width: 100%;
+    height: 500px;
+
+    position: absolute;
+    top: 100px;
+
+    overflow: hidden;
+}
+.heroBackground {
+    background-color: greenyellow;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 1;
+}
+.heroBackground.unlock {
+    transition-property: transform;
+    transition-duration: 2s;
+    transition-timing-function: ease;
+    transition-delay: 0.1s;
+
+    transform: translateY(-500px);
+}
+.lock {
+    width: 50px;
+    height: 50px;
+    animation-name: swing;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.unlock-btn {
+    width: 50px;
+    height: 50px;
+    
+    background: none;
+    border: none;
+
+    position: relative;
+    top: -10%;
+    cursor: pointer;
+}
+
+.heroContent {
+    width: 100%;
+    height: 100%;
+    border: 1px solid greenyellow;
+    border-radius: 15px;
+
+    position: relative;
+    top: -500px;
+}
+.heroContent h1 {
+    color: white;
+    display: inline-block;
+    position: relative;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.heroContent span {
+    color: white;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+span.introduce {
+    transition-property: left;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    transition-delay: 1s;
+
+    left: 50%;
+}
+
+@keyframes swing {
+    from {
+        transform: rotate(0deg);
+    }
+    5% {
+        transform: rotate(15deg);
+    }
+    10% {
+        transform: rotate(-15deg);
+    }
+    15% {
+        transform: rotate(-15deg);
+    }
+    20% {
+        transform: rotate(15deg);
+    }
+    25% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+/* about 파트 */
+
+.about {
+    width: 100%;
+    height: 500px;
+    padding: 50px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    top: 600px;
+
+    gap: 30px;
+}
+
+.aboutBox {
+    border: 5px solid greenyellow;
+    border-radius: 15px;
+    width: 40%;
+    height: 60%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    position: relative;
+    z-index: 0;
+}
+
+.boxBackground {
+    background-color: #1a1a1a;
+    width: 100%;
+    height: 100%;
+
+    position: absolute;
+    top: 100%;
+}
+
+.loadingButton {
+    background-color: greenyellow;
+    border: none;
+    border-radius: 5px;
+    color: black;
+
+    padding: 3px 5px;
+    cursor: pointer;    
+    z-index: 1;
+
+    animation-name: hovering;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.loading1 {
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+
+    position: relative;
+
+    display: none;
+}
+.loading1Progress {
+    color: greenyellow;
+    font-weight: 700;
+
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+.loading1Background {
+    border: 5px solid rgb(92, 149, 0);
+    border-radius: 100%;
+    width: 100%;
+    height: 100%;
+}
+.loading1Bar {
+    border: 5px solid transparent;
+    border-top-color: greenyellow;
+    border-radius: 100%;
+    width: 100%;
+    height: 100%;   
+
+    position: relative;
+    top: -100%;
+
+    animation-name: loading1;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes loading1 {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+@keyframes hovering {
+    0% {
+        transform: translateY(0%);
+    }
+    10% {
+        transform: translateY(20%);
+    }
+    20% {
+        transform: translateY(0%);
+    }
+    100% {
+        transform: translateY(0%);
+    }
+}
+.boxContent {
+    color: greenyellow;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+}
+.boxContent.active:hover {
+    color: white;
+    cursor: default;
+}
+
+/* skills 파트 */
+
+.skills {
+    width: 100%;
+    height: 500px;
+
+    position: absolute;
+    top: 1200px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    opacity: 0;
+}
+.skillBox {
+    width: 33%;
+    height: 30px;
+    border-top: 1px solid greenyellow;
+    background-color: #1a1a1a;
+    color: greenyellow;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    transition: height;
+    transition-duration: 0.5s;
+}
+.skillBox:hover {
+    color: white;
+    border-top: 1px solid greenyellow;
+
+    transition: height;
+    transition-duration: 0.5s;
+
+    height: 250px;
+}
+.skillContent {
+    width: 100%;
+
+    /* display: none; */
+    text-align: center;
+
+    margin: 20px 0px;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+.skillImg1 {
+    width: 50%;
+    opacity: 0;
+}
+.skillImg2 {
+    width: 70%;
+    opacity: 0;
+    margin-top: 10px;
+}
+.skillImg3 {
+    width: 70%;
+    opacity: 0;
+    margin-top: 10px;
+}
+.skillImg1.active, .skillImg2.active, .skillImg3.active {
+    transition: opacity;
+    transition-duration: 0.5s;
+    
+    opacity: 1;
+}
+
+/* projects 파트 - 탭 화면*/
+
+.projects {
+    width: 100%;
+    height: 600px;
+
+    position: absolute;
+    top: 1500px;
+}
+.projectHeader {
+    width: 320px;
+    height: 50px;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.tab {
+    background: none;
+    border: none;
+    border-left: 3px solid greenyellow;
+    background-color: #1a1a1a;
+    color: greenyellow;
+
+    width: 100px;
+    height: 100%;
+
+    cursor: pointer;
+}
+.tab.active {
+    background-color: gray;
+    color: black;
+}
+
+.projectBody {
+    width: 100%;
+    height: 550px;
+}
+.projectWindow {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* contact 파트 */
+
+.contact {
+    width: 100%;
+    height: 300px;
+    padding: 30px 0px;
+    background-color: #1a1a1a;
+    border-top: 1px solid greenyellow;
+
+    position: absolute;
+    top: 2150px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.contactImgBox {
+    width: 40%;
+    height: 100%;
+    color: greenyellow;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.contactImgBox h2 {
+    transform: rotateZ(10deg);
+}
+.contactImgBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contactContent {
+    width: 60%;
+    height: 100%;
+    color: greenyellow;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.contactContent ul {
+    height: 75%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+/* .contactContent1 {
+    width: 100%;
+    height: 50px;
+    background-color: aqua;
+}
+.contactContent2 {
+    width: 100%;
+    height: 50px;
+    background-color: aqua;
+}
+.contactContent3 {
+    width: 100%;
+    height: 50px;
+    background-color: aqua;
+} */
+
+/* .skills {
+    background-color: #1a1a1a;
+    border-top: 5px solid greenyellow;
+    border-bottom: 5px solid greenyellow;
+    width: 100%;
+    height: 500px;
+
+    position: absolute;
+    top: 1200px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    opacity: 0;
+}
+.skills p {
+    width: 100%;
+    border-top: 3px dotted gray;
+}
+.skillBox {
+    color: greenyellow;
+    width: 100%;
+    height: 100%;
+    border: 3px dotted greenyellow;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+} */
+

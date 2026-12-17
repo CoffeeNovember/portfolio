@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(227, 227, 227);
+}
+
+.game {
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: white;
+    text-align: center;
+}
+
+#word {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+input {
+    padding: 10px;
+    font-size: 18px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#message {
+    height: 25px;
+    color: red;
+}
+
+#history {
+    color: gray;
+    line-height: 30px;
+    overflow-wrap: anywhere;
+}
